@@ -33,6 +33,7 @@ The project demonstrates several techniques relevant to PowerShell threat analys
 
 The primary objective is to demonstrate why reviewing function names, comments, application descriptions and apparent administrative functionality is insufficient when assessing PowerShell script security.
 
+The malicious payload is hidden on line 236, following a long sequence of whitespace characters.
 ## Prerequisites
 
 Running the PoC requires an active account on [nm-games.eu](https://nm-games.eu).
@@ -41,11 +42,13 @@ The account status must be configured to contain the IP address of the server ho
 
 This configuration is required for the PoC's remote content retrieval mechanism to function.
 
+After downloading poc.ps1, the user ID must be changed from <id> to the appropriate value associated with the user created in the previous step.
+
 ## Educational Purpose
 
 This project was developed exclusively for educational purposes, particularly for:
 
-- PowerShell malware analysis.
+- Cybersecurity awareness
 - Blue Team training.
 - Static and dynamic script analysis.
 - Detection engineering.
