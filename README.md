@@ -44,6 +44,8 @@ This configuration is required for the PoC's remote content retrieval mechanism 
 
 After downloading poc.ps1, the user ID must be changed from <id> to the appropriate value associated with the user created in the previous step.
 
+The reverse shell payload should be named login by default. However, a custom filename can be used if desired. In that case, the corresponding reference must also be updated in the same line of code by replacing login with the chosen filename (e.g., $_/custom_name).
+
 ## Educational Purpose
 
 This project was developed exclusively for educational purposes, particularly for:
